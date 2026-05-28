@@ -1,0 +1,78 @@
+* {
+  background-color: #ffffff72;
+  color: rgb(21, 27, 136);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formulario button:hover {
+  background-color: #32387c;
+}
+
+.busca {
+  margin-bottom: 20px;
+}
+
+.busca input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #0e0404;
+}
+
+.tabela-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #0a0606;
+}
+
+th {
+  background-color: #5d7fc8;
+  color: white;
+}
+.aprovado {
+  color: green;
+  font-weight: bold;
+}
+
+.reprovado {
+  color: red;
+  font-weight: bold;
+}
+
+.estatisticas {
+  margin-top: 30px;
+  background-color: #97a6b7;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.estatisticas h2 {
+  margin-bottom: 15px;
+}
+
+.estatisticas p {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .formulario {
+    flex-direction: column;
+  }
+
+  .formulario button {
+    width: 100%;
+  }
+}
